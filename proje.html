@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>کلیک‌خانه | فروشگاه موس و کیبورد گیمینگ</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080d;--fg:#e9ecf5;--mut:#8b90a3;--card:#0e1018;--line:#1f2230;--stage:#05060a;--ac:#00e5ff;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8;background-image:radial-gradient(60rem 30rem at 85% -5%,color-mix(in srgb,var(--ac) 16%,transparent),transparent),linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+button{font:inherit;cursor:pointer;border:0;border-radius:8px;padding:.55rem 1.1rem;background:var(--ac);color:#041014;font-weight:800;transition:filter .2s,transform .1s}
+button:hover{filter:brightness(1.15);box-shadow:0 0 18px color-mix(in srgb,var(--ac) 60%,transparent)}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+button.ghost:hover{border-color:var(--ac);box-shadow:none;color:var(--ac)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(7,8,13,.88);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:space-between;padding:.6rem clamp(1rem,4vw,3rem);position:sticky}
+header::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,#00e5ff,#ff3d81,#8cff3d,#ffb020,#00e5ff);background-size:300% 100%;animation:fl 6s linear infinite}
+@keyframes fl{to{background-position:300% 0}}
+.logo{font-weight:900;font-size:1.5rem;letter-spacing:-.02em}
+.logo i{font-style:normal;color:var(--ac);text-shadow:0 0 14px var(--ac)}
+nav{display:flex;gap:1.4rem;font-size:.9rem;color:var(--mut)}
+nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--ac)}
+main{max-width:1200px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.hero{display:grid;grid-template-columns:1fr 1.3fr;gap:2rem;align-items:center;padding:2.2rem 0}
+.badge{display:inline-block;border:1px solid var(--ac);color:var(--ac);border-radius:6px;padding:0 .7rem;font-size:.8rem;font-weight:600;margin-bottom:.6rem}
+h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.35;margin:0 0 .6rem;font-weight:900}
+.lead{color:var(--mut);margin:0 0 1.2rem;max-width:34em}
+h2{margin:0;font-size:1.5rem}
+#pn{font-size:1.6rem;color:var(--ac);text-shadow:0 0 18px color-mix(in srgb,var(--ac) 50%,transparent)}
+.rate{color:#ffb020;font-size:.9rem}.rate small{color:var(--mut)}
+.specs{margin:.5rem 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.specs li{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:0 .7rem;font-size:.82rem;color:var(--mut)}
+.stats{display:grid;gap:.35rem;margin:.8rem 0}
+.st{display:grid;grid-template-columns:3.5rem 1fr 2rem;gap:.6rem;align-items:center;font-size:.8rem;color:var(--mut)}
+.st div{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.st i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),#ff3d81);box-shadow:0 0 10px var(--ac);transition:width .6s}
+.buy{display:flex;flex-wrap:wrap;gap:.8rem 1.2rem;align-items:center}
+.price b{font-size:1.4rem}.price s{color:var(--mut);font-size:.85rem;margin-inline-start:.5rem}
+.price em{font-style:normal;background:#ff3d81;color:#fff;border-radius:6px;padding:0 .5rem;font-size:.8rem;margin-inline-start:.4rem}
+.sw{display:flex;gap:.5rem;align-items:center;font-size:.85rem;color:var(--mut);margin:.8rem 0}
+.sw button{width:26px;height:26px;padding:0;border-radius:50%;border:2px solid var(--line)}
+.sw button[aria-pressed="true"]{border-color:#fff;transform:scale(1.2);box-shadow:0 0 12px currentColor}
+#stage{position:relative;aspect-ratio:4/3;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,var(--ac) 22%,#0a0c12),var(--stage) 70%);border:1px solid var(--line);border-radius:18px;overflow:hidden;touch-action:pan-y;cursor:grab;box-shadow:0 0 60px color-mix(in srgb,var(--ac) 18%,transparent)}
+#stage::before,#stage::after{content:"";position:absolute;width:34px;height:34px;border:2px solid var(--ac);pointer-events:none;z-index:2}
+#stage::before{top:10px;inset-inline-start:10px;border-width:2px 0 0 2px}
+html[dir=rtl] #stage::before{border-width:2px 2px 0 0}
+#stage::after{bottom:10px;inset-inline-end:10px;border-width:0 2px 2px 0}
+html[dir=rtl] #stage::after{border-width:0 0 2px 2px}
+#stage canvas{display:block;width:100%;height:100%}
+#hint{position:absolute;bottom:.8rem;inset-inline:0;text-align:center;font-size:.8rem;color:var(--mut);pointer-events:none}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;margin:.5rem 0 2rem}
+.trust div{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:.8rem 1rem;font-size:.88rem;color:var(--mut)}
+.trust b{display:block;color:var(--fg)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1rem 0;flex-wrap:wrap}
+.tabs{display:flex;gap:.4rem}
+.tabs button[aria-pressed="false"]{background:transparent;color:var(--fg);border:1px solid var(--line)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;padding-bottom:3rem}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem;display:flex;flex-direction:column;gap:.35rem;transition:border-color .2s,box-shadow .2s,transform .2s}
+.card:hover{border-color:var(--ac);box-shadow:0 0 28px color-mix(in srgb,var(--ac) 25%,transparent);transform:translateY(-3px)}
+.card img{width:100%;border-radius:10px;background:radial-gradient(circle,#161a26,#07080d);aspect-ratio:4/3;object-fit:cover}
+.tag{position:absolute;top:1.2rem;inset-inline-start:1.2rem;background:#ff3d81;color:#fff;font-size:.75rem;font-weight:800;border-radius:6px;padding:0 .6rem}
+.card h3{margin:.3rem 0 0;font-size:1.05rem}
+.card p{margin:0;color:var(--mut);font-size:.85rem;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.row span{display:flex;gap:.4rem}.row button{padding:.35rem .7rem;font-size:.85rem}
+footer{border-top:1px solid var(--line);color:var(--mut);text-align:center;padding:1.5rem;font-size:.85rem}
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:19;opacity:0;pointer-events:none;transition:opacity .25s}
+#ov.on{opacity:1;pointer-events:auto}
+#cart{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(380px,100%);background:var(--card);border-inline-end:1px solid var(--ac);z-index:20;padding:calc(1rem + env(safe-area-inset-top,0px)) 1rem calc(1rem + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s;visibility:hidden}
+#cart.open{transform:none;visibility:visible}
+#cart ul{list-style:none;padding:0;margin:1rem 0;flex:1;overflow:auto}
+#cart li{display:flex;justify-content:space-between;align-items:center;gap:.5rem;border-bottom:1px solid var(--line);padding:.6rem 0;font-size:.9rem}
+.qty{display:flex;align-items:center;gap:.4rem}.qty button{width:28px;height:28px;padding:0}
+#toast{position:fixed;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));inset-inline:0;margin:auto;width:max-content;max-width:90%;background:var(--ac);color:#041014;font-weight:800;padding:.6rem 1.2rem;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:30}
+#toast.on{opacity:1}
+@media(max-width:820px){.hero{grid-template-columns:1fr}nav{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">کلیک<i>‌خانه</i></div>
+  <nav><a href="#products">محصولات</a><a href="#trust">ضمانت و ارسال</a></nav>
+  <button id="cartBtn" aria-label="سبد خرید">🛒 سبد خرید (<span id="cnt">۰</span>)</button>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <span class="badge" id="pt"></span>
+      <h1>سلاح بعدی‌ات را قبل از خرید، دست بگیر</h1>
+      <p class="lead">مدل سه‌بعدی واقعی هر موس و کیبورد را بچرخان، نورپردازی RGB را عوض کن و با خیال راحت سفارش بده.</p>
+      <h2 id="pn"></h2>
+      <div class="rate" id="pr"></div>
+      <ul class="specs" id="ps"></ul>
+      <div class="stats" id="pst"></div>
+      <div class="sw" id="sw"></div>
+      <div class="buy">
+        <div class="price" id="pp"></div>
+        <button id="pa">افزودن به سبد</button>
+      </div>
+    </div>
+    <div id="stage" aria-label="نمایش سه‌بعدی محصول"><div id="hint">برای چرخاندن، مدل را بکشید</div></div>
+  </section>
+  <section class="trust" id="trust">
+    <div><b>ارسال سریع</b>تحویل تهران ۲۴ ساعته</div>
+    <div><b>گارانتی ۱۸ ماهه</b>تعویض در ۷ روز اول</div>
+    <div><b>پرداخت امن</b>پرداخت در محل در شهرهای منتخب</div>
+    <div><b>پشتیبانی گیمرها</b>راهنمایی انتخاب هر روز تا ۲۴</div>
+  </section>
+  <div class="bar" id="products">
+    <h2>محصولات</h2>
+    <div class="tabs" id="tabs">
+      <button data-f="all" aria-pressed="true">همه</button>
+      <button data-f="mouse" aria-pressed="false">موس</button>
+      <button data-f="keyboard" aria-pressed="false">کیبورد</button>
+      <button data-f="pad" aria-pressed="false">پد ماوس</button>
+      <button data-f="headset" aria-pressed="false">هدست</button>
+    </div>
+  </div>
+  <div id="grid"></div>
+</main>
+<footer>کلیک‌خانه؛ نسخه نمایشی فروشگاه. پرداخت واقعی در آن فعال نیست.</footer>
+<div id="ov"></div>
+<aside id="cart" aria-label="سبد خرید">
+  <div style="display:flex;justify-content:space-between;align-items:center"><h2>سبد خرید</h2><button class="ghost" id="cc">بستن</button></div>
+  <ul id="cl"></ul>
+  <div class="row"><b>جمع کل: <span id="ct">۰</span></b><button id="co">ثبت سفارش</button></div>
+</aside>
+<div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),fa=n=>n.toLocaleString('fa-IR'),fmt=n=>fa(n)+' تومان';
+const P=[
+{id:1,name:'موس گیمینگ نووا X',type:'mouse',price:1450000,old:1790000,tag:'پرفروش',body:0x15171f,desc:'سبک و سریع برای بازی‌های رقابتی؛ سنسور ۲۶ هزار DPI و سوییچ نوری.',specs:['۵۸ گرم','۲۶K DPI','سوییچ نوری'],stats:[['سرعت',96],['دقت',98],['راحتی',86]],rate:4.8,rev:1240},
+{id:2,name:'موس بی‌سیم آئرو',type:'mouse',price:890000,old:0,tag:'بی‌سیم',body:0xdfe3ea,desc:'موس بی‌سیم سفید با باتری ۷۰ ساعته برای کار و بازی.',specs:['بلوتوث و ۲.۴ گیگ','۷۰ ساعت شارژ','ساکت'],stats:[['سرعت',78],['دقت',84],['راحتی',94]],rate:4.5,rev:620},
+{id:3,name:'موس فانتوم Z',type:'mouse',price:1690000,old:1990000,tag:'جدید',body:0x2c1a55,desc:'بدنه بنفش براق، نرخ نمونه‌برداری ۸ کیلوهرتز برای تورنمنت.',specs:['۴۹ گرم','۳۶K DPI','۸K پولینگ'],stats:[['سرعت',99],['دقت',97],['راحتی',82]],rate:4.9,rev:318},
+{id:4,name:'کیبورد مکانیکی تایتان',type:'keyboard',price:2950000,old:0,tag:'',body:0x23262f,key:0xc9ccd6,desc:'کیبورد فشرده ۷۵٪ با سوییچ قابل تعویض و بدنه آلومینیومی.',specs:['چیدمان ۷۵٪','هات‌سواپ','بدنه آلومینیوم'],stats:[['سرعت',90],['کیفیت',96],['صدا',92]],rate:4.7,rev:845},
+{id:5,name:'کیبورد پالس RGB',type:'keyboard',price:2350000,old:2790000,tag:'تخفیف',body:0x0d0f15,key:0x1a1c25,desc:'کیبورد گیمینگ با نور RGB هر کلید و کی‌کپ‌های مشکی.',specs:['نور RGB','سوییچ قرمز','کابل بافته'],stats:[['سرعت',93],['کیفیت',85],['صدا',80]],rate:4.6,rev:1530},
+{id:6,name:'کیبورد اسپکتر سفید',type:'keyboard',price:3250000,old:0,tag:'محدود',body:0x2a2c3a,key:0xf1f1f4,desc:'کی‌کپ‌های سفید روی بدنه تیره؛ نور زیر کلیدها از لای شکاف‌ها می‌تابد.',specs:['سوییچ خطی','ساکت','پایه مچ'],stats:[['سرعت',88],['کیفیت',94],['صدا',97]],rate:4.8,rev:204},
+{id:7,name:'موس سایبر ردلاین',type:'mouse',price:1250000,old:1490000,tag:'تخفیف',body:0x8c1020,desc:'بدنه قرمز براق با شکل متقارن؛ مناسب بازی‌های اکشن و FPS.',specs:['۶۲ گرم','۱۶K DPI','کابل پارآکورد'],stats:[['سرعت',90],['دقت',92],['راحتی',88]],rate:4.6,rev:412},
+{id:8,name:'موس ارگونومیک گرند',type:'mouse',price:1120000,old:0,tag:'',body:0x234a3c,desc:'شکل ارگونومیک برای کف‌دست‌های بزرگ و ساعت‌ها بازی بدون خستگی.',specs:['۷۸ گرم','۱۲K DPI','۶ دکمه'],stats:[['سرعت',82],['دقت',88],['راحتی',98]],rate:4.7,rev:287},
+{id:9,name:'کیبورد مینی کوانتوم',type:'keyboard',price:2650000,old:3050000,tag:'جدید',body:0x1b2a4a,key:0x2b3550,desc:'بدنه آبی تیره با کی‌کپ‌های دو رنگ و نور RGB زیر هر کلید.',specs:['بی‌سیم','سوییچ قهوه‌ای','باتری ۴۰ ساعته'],stats:[['سرعت',89],['کیفیت',91],['صدا',86]],rate:4.5,rev:176},
+{id:10,name:'پد ماوس بزرگ آرورا',type:'pad',price:790000,old:0,tag:'پرفروش',body:0x0c0e14,desc:'پد پارچه‌ای بزرگ برای موس و کیبورد، با لبه RGB و کف ضدلغزش.',specs:['۹۰×۴۰ سانت','لبه RGB','ضدلغزش'],stats:[['لغزندگی',90],['دوام',88],['اندازه',100]],rate:4.7,rev:930},
+{id:11,name:'پد سخت گلس‌پرو',type:'pad',price:1190000,old:1390000,tag:'جدید',body:0x1a1c24,desc:'سطح سخت و بسیار روان برای حرکت‌های سریع و دقیق.',specs:['سطح سخت','لبه RGB','۴۰×۳۲ سانت'],stats:[['لغزندگی',98],['دوام',95],['اندازه',60]],rate:4.6,rev:254},
+{id:12,name:'هدست گیمینگ سونیک ۷.۱',type:'headset',price:2150000,old:2590000,tag:'پرفروش',body:0x1b1d26,desc:'صدای فراگیر ۷.۱ با میکروفون جداشدنی و پدهای نرم.',specs:['صدای ۷.۱','میکروفون جداشدنی','نور RGB'],stats:[['صدا',94],['میکروفون',90],['راحتی',88]],rate:4.8,rev:1105},
+{id:13,name:'هدست بی‌سیم ایکو',type:'headset',price:3450000,old:0,tag:'بی‌سیم',body:0xdfe3ea,desc:'هدست بی‌سیم سفید با تأخیر بسیار کم و باتری ۵۰ ساعته.',specs:['۲.۴ گیگ','۵۰ ساعت شارژ','حذف نویز'],stats:[['صدا',92],['میکروفون',86],['راحتی',95]],rate:4.7,rev:392}
+];
+const ACC=[0x00e5ff,0xff3d81,0x8cff3d,0xffb020,'rgb'];
+let cur=P[0],accent=ACC[0],cart={},filter='all',rot=.6,drag=false,lx=0,fr=0;
+try{cart=JSON.parse(localStorage.getItem('kh-cart')||'{}')}catch(e){}
+
+/* ---------- 3D ---------- */
+const stage=$('#stage'),V=THREE.Vector3;
+const R=new THREE.WebGLRenderer({antialias:true,alpha:true});
+R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.setPixelRatio(Math.min(devicePixelRatio,2));
+stage.appendChild(R.domElement);
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(34,4/3,.1,100);
+/* محیط بازتاب: چند سافت‌باکس رنگی برای براقیت واقعی */
+const E=new THREE.Scene();
+E.add(new THREE.Mesh(new THREE.BoxGeometry(40,40,40),new THREE.MeshBasicMaterial({color:0x07080c,side:THREE.BackSide})));
+[[0,14,0,16,.4,8,0xffffff,5],[-13,4,0,.4,6,12,0x00e5ff,6],[13,4,0,.4,6,12,0xff3d81,6],[0,5,-14,16,4,.4,0xffffff,3]].forEach(a=>{const m=new THREE.Mesh(new THREE.BoxGeometry(a[3],a[4],a[5]),new THREE.MeshBasicMaterial({color:new THREE.Color(a[6]).multiplyScalar(a[7])}));m.position.set(a[0],a[1],a[2]);E.add(m)});
+S.environment=new THREE.PMREMGenerator(R).fromScene(E,.03).texture;
+S.add(new THREE.AmbientLight(0xffffff,.25));
+const D=new THREE.DirectionalLight(0xffffff,.9);D.position.set(3,8,4);D.castShadow=true;D.shadow.mapSize.set(1024,1024);D.shadow.radius=5;
+Object.assign(D.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:1,far:25});S.add(D);
+const PL=new THREE.PointLight(0xffffff,1.3,16);PL.position.set(-4,1.5,2);S.add(PL);
+const PL2=new THREE.PointLight(0xffffff,1.1,16);PL2.position.set(4,1.5,-2);S.add(PL2);
+const FL=new THREE.Mesh(new THREE.CircleGeometry(9,64),new THREE.MeshStandardMaterial({color:0x0b0d14,roughness:.38,metalness:.6}));
+FL.rotation.x=-Math.PI/2;FL.receiveShadow=true;S.add(FL);
+const FR=new THREE.Mesh(new THREE.RingGeometry(3.1,3.17,96),new THREE.MeshBasicMaterial({color:0xffffff}));FR.rotation.x=-Math.PI/2;S.add(FR);
+const G=new THREE.Group();S.add(G);
+const M=(c,o)=>new THREE.MeshPhysicalMaterial(Object.assign({color:c,roughness:.45,metalness:.2,envMapIntensity:.9},o||{}));
+const mesh=(g,m,x,y,z)=>{const o=new THREE.Mesh(g,m);o.position.set(x||0,y||0,z||0);o.castShadow=o.receiveShadow=true;return o};
+let GLW=[],KEYS=[];
+const glow=x=>{const m=new THREE.MeshBasicMaterial({color:0xffffff});GLW.push({m,x:x||0});return m};
+const tmp=new THREE.Color();
+function rgbAt(t,x){if(accent==='rgb')return tmp.setHSL((((t*.12+x*.05)%1)+1)%1,1,.55);return tmp.setHex(accent).multiplyScalar(.75+.25*Math.sin(t*2.5+x*.8))}
+const sm=v=>v*v*(3-2*v),tp=v=>1-.2*sm((1-v)/2),HY=v=>.62*(1+.35*sm((v+1)/2));
+const surf=(x,z)=>{const v=z/1.5,u=x/(.95*tp(v)),r=1-u*u-v*v;return r>0?HY(v)*Math.sqrt(r):0};
+const tube=(pts,r,m,cl)=>mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts,cl),cl?128:48,r,8,cl),m);
+const tk=(w,d,h)=>{const g=new THREE.BoxGeometry(w,h||.3,d),p=g.attributes.position;for(let i=0;i<p.count;i++)if(p.getY(i)>0){p.setX(i,p.getX(i)*.8);p.setZ(i,p.getZ(i)*.8)}g.computeVertexNormals();return g};
+
+function build(){
+  while(G.children.length)G.remove(G.children[0]);GLW=[];KEYS=[];
+  const mouse=cur.type==='mouse';
+  if(mouse){
+    const g=new THREE.SphereGeometry(1,72,48),p=g.attributes.position;
+    for(let i=0;i<p.count;i++){const a=p.getX(i),b=Math.max(p.getY(i),0),c=p.getZ(i);p.setXYZ(i,a*.95*tp(c),b*HY(c),c*1.5)}
+    g.computeVertexNormals();
+    G.add(mesh(g,M(cur.body,{roughness:.32,metalness:.1,clearcoat:1,clearcoatRoughness:.12})));
+    const bg=new THREE.CylinderGeometry(1,1,.05,64),bp=bg.attributes.position;
+    for(let i=0;i<bp.count;i++)bp.setXZ(i,bp.getX(i)*.95*tp(bp.getZ(i)),bp.getZ(i)*1.5);
+    G.add(mesh(bg,M(0x08090d,{roughness:.7})));
+    const dk=M(0x050608,{roughness:.85}),rub=M(0x101218,{roughness:.95,metalness:0});
+    let pts=[];for(let z=-1.42;z<=-.3;z+=.1)pts.push(new V(0,surf(0,z)+.004,z));G.add(tube(pts,.012,dk));
+    pts=[];for(let u=-.85;u<=.86;u+=.17){const x=u*.95*tp(-.2);pts.push(new V(x,surf(x,-.3)+.004,-.3))}G.add(tube(pts,.012,dk));
+    const wy=surf(0,-.75);
+    G.add(mesh(new THREE.BoxGeometry(.24,.06,.36),dk,0,wy,-.75));
+    const w=mesh(new THREE.CylinderGeometry(.115,.115,.17,18),rub,0,wy+.02,-.75);w.rotation.z=Math.PI/2;G.add(w);
+    [-.1,.1].forEach(x=>{const r=mesh(new THREE.TorusGeometry(.118,.012,8,32),glow(0),x,wy+.02,-.75);r.rotation.y=Math.PI/2;G.add(r)});
+    [-.55,-.25].forEach(z=>{const x=-.93*tp(z/1.5)*.98;G.add(mesh(new THREE.BoxGeometry(.07,.09,.22),M(0x20232d,{roughness:.6}),x,.2,z))});
+    const gp=[-.2,.2].map(z=>new V(.95*tp(z/1.5)*.985,.2,z+.3));
+    G.add(mesh(new THREE.BoxGeometry(.05,.22,.8),rub,.93*tp(.1)*.97,.2,.35));
+    const lg=mesh(new THREE.SphereGeometry(.15,24,8),glow(0),0,surf(0,.75)-.006,.75);lg.scale.y=.12;G.add(lg);
+    const rp=[];for(let k=0;k<64;k++){const a=k/64*6.2832,s=Math.sin(a);rp.push(new V(Math.cos(a)*.95*tp(s)*.97,.03,s*1.5*.97))}
+    G.add(tube(rp,.028,glow(1),true));
+    C.position.set(0,3.2,4.7);C.lookAt(0,.25,0);FL.position.y=-.03;FR.position.y=-.028;FR.scale.setScalar(1);
+  }else if(cur.type==='pad'){
+    G.add(mesh(new THREE.BoxGeometry(7.2,.08,3.8),M(cur.body,{roughness:.95,metalness:0,envMapIntensity:.3}),0,.04,0));
+    [-1.9,1.9].forEach((z,i)=>G.add(mesh(new THREE.BoxGeometry(7.2,.03,.05),glow(i),0,.09,z)));
+    [-3.6,3.6].forEach(x=>G.add(mesh(new THREE.BoxGeometry(.05,.03,3.8),glow(x),x,.09,0)));
+    const rg=mesh(new THREE.TorusGeometry(.7,.025,8,64),glow(0),0,.09,0);rg.rotation.x=Math.PI/2;G.add(rg);
+    C.position.set(0,5.4,5.4);C.lookAt(0,0,0);FL.position.y=-.005;FR.position.y=-.002;FR.scale.setScalar(1.9);
+  }else if(cur.type==='headset'){
+    const H=new THREE.Group();H.position.y=.66;G.add(H);
+    const cm=M(cur.body,{roughness:.35,metalness:.5,clearcoat:.6}),pd=M(0x16181f,{roughness:.95,metalness:0});
+    const band=mesh(new THREE.TorusGeometry(1.5,.07,12,64,Math.PI),cm);band.scale.y=1.1;H.add(band);
+    [-1,1].forEach(s=>{
+      const c=mesh(new THREE.CylinderGeometry(.62,.62,.35,40),cm,s*1.55,0,0);c.rotation.z=Math.PI/2;H.add(c);
+      const e=mesh(new THREE.TorusGeometry(.48,.17,16,40),pd,s*1.3,0,0);e.rotation.y=Math.PI/2;H.add(e);
+      const r=mesh(new THREE.TorusGeometry(.4,.03,8,40),glow(s),s*1.74,0,0);r.rotation.y=Math.PI/2;H.add(r);
+    });
+    H.add(tube([new V(-1.75,-.1,.1),new V(-1.9,-.35,.8),new V(-1.5,-.5,1.3),new V(-1,-.45,1.6)],.035,cm));
+    H.add(mesh(new THREE.SphereGeometry(.09,16,12),pd,-1,-.45,1.6));
+    C.position.set(0,2.6,7.8);C.lookAt(0,1,0);FL.position.y=0;FR.position.y=.002;FR.scale.setScalar(1.2);
+  }else{
+    G.add(mesh(new THREE.BoxGeometry(10,.5,3.7),M(cur.body,{roughness:.3,metalness:.85,clearcoat:.4}),0,-.2,0));
+    G.add(mesh(new THREE.BoxGeometry(9.5,.04,3.4),M(0x0a0b10,{roughness:.6,metalness:.6}),0,.06,0));
+    const km=M(cur.key,{roughness:.5,metalness:.05,clearcoat:.3,clearcoatRoughness:.4}),mod=M(cur.key===0xf1f1f4?0x9aa0b4:0x2a2d3a,{roughness:.55}),hot=M(0xe0452b,{roughness:.4});
+    const pitch=.62,x0=-(14*pitch)/2+pitch/2,kg=tk(.56,.56);
+    const add=(g,w,m,x,z)=>{const k=mesh(g,m,x,.27,z);G.add(k);KEYS.push({k,x});const gp=new THREE.Mesh(new THREE.PlaneGeometry(w+.04,.6),glow(x));gp.rotation.x=-Math.PI/2;gp.position.set(x,.09,z);G.add(gp)};
+    for(let r=0;r<5;r++){const z=-1.24+r*.62;
+      if(r<4)for(let c=0;c<14;c++)add(kg,.56,(r===0&&c===0)?hot:(c===0||c===13?mod:km),x0+c*pitch,z);
+      else{for(let c=0;c<4;c++)add(kg,.56,mod,x0+c*pitch,z);add(tk(6*pitch-.06,.56),6*pitch-.06,km,x0+6.5*pitch,z);for(let c=10;c<14;c++)add(kg,.56,mod,x0+c*pitch,z)}}
+    const kn=mesh(new THREE.CylinderGeometry(.2,.22,.2,32),M(0xb7bccb,{metalness:1,roughness:.25}),4.62,.12,-1.35);G.add(kn);
+    C.position.set(0,5.6,7.6);C.lookAt(0,0,.2);FL.position.y=-.46;FR.position.y=-.455;FR.scale.setScalar(1.9);
+  }
+}
+function frame(t){
+  GLW.forEach(o=>o.m.color.copy(rgbAt(t,o.x)));
+  PL.color.copy(rgbAt(t,0));PL2.color.copy(rgbAt(t,6));FR.material.color.copy(rgbAt(t,2));
+  KEYS.forEach(o=>o.k.position.y=.27-Math.pow(Math.max(0,Math.sin(t*2.2-o.x*.9)),8)*.05);
+  if(accent==='rgb'&&(++fr%8===0))document.documentElement.style.setProperty('--ac','#'+rgbAt(t,0).getHexString());
+}
+function size(){const w=stage.clientWidth,h=stage.clientHeight;if(!w)return;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()}
+new ResizeObserver(size).observe(stage);size();
+stage.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;stage.setPointerCapture(e.pointerId);stage.style.cursor='grabbing'});
+stage.addEventListener('pointermove',e=>{if(drag){rot+=(e.clientX-lx)*.01;lx=e.clientX}});
+['pointerup','pointercancel'].forEach(t=>stage.addEventListener(t,()=>{drag=false;stage.style.cursor='grab'}));
+(function loop(now){if(!drag)rot+=.004;frame(now/1000);G.rotation.y=rot;R.render(S,C);requestAnimationFrame(loop)})(0);
+function snap(p){cur=p;build();R.setSize(520,390,false);C.aspect=4/3;C.updateProjectionMatrix();frame(2.4);G.rotation.y=p.type==='mouse'?.7:.35;R.render(S,C);p.img=R.domElement.toDataURL('image/webp',.9)}
+
+/* ---------- UI ---------- */
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+const stars=r=>'★'.repeat(Math.round(r))+'☆'.repeat(5-Math.round(r));
+function show(p){
+  cur=p;$('#pn').textContent=p.name;$('#pt').textContent=p.tag||({mouse:'موس گیمینگ',keyboard:'کیبورد گیمینگ',pad:'پد ماوس',headset:'هدست گیمینگ'})[p.type];
+  $('#pr').innerHTML=`${stars(p.rate)} ${fa(p.rate)} <small>(${fa(p.rev)} نظر)</small>`;
+  $('#pp').innerHTML=`<b>${fmt(p.price)}</b>${p.old?`<s>${fa(p.old)}</s><em>${fa(Math.round(100-p.price/p.old*100))}٪ تخفیف</em>`:''}`;
+  $('#ps').innerHTML=p.specs.map(s=>`<li>${s}</li>`).join('');
+  $('#pst').innerHTML=p.stats.map(s=>`<div class="st"><span>${s[0]}</span><div><i style="width:${s[1]}%"></i></div><span>${fa(s[1])}</span></div>`).join('');
+  build();
+}
+function setAcc(c){accent=c;document.documentElement.style.setProperty('--ac',c==='rgb'?'#00e5ff':'#'+c.toString(16).padStart(6,'0'))}
+function swatches(){
+  const sw=$('#sw');sw.innerHTML='رنگ نور:';
+  ACC.forEach(c=>{const b=document.createElement('button');const hx=c==='rgb'?'':'#'+c.toString(16).padStart(6,'0');
+    b.style.background=c==='rgb'?'conic-gradient(#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)':hx;b.style.color=hx||'#fff';
+    b.setAttribute('aria-label',c==='rgb'?'نور RGB چرخان':'رنگ نور');b.setAttribute('aria-pressed',c===accent);
+    b.onclick=()=>{setAcc(c);swatches()};sw.appendChild(b)})
+}
+function grid(){
+  $('#grid').innerHTML=P.filter(p=>filter==='all'||p.type===filter).map(p=>`<article class="card">${p.tag?`<span class="tag">${p.tag}</span>`:''}<img src="${p.img}" alt="${p.name}" loading="lazy"><h3>${p.name}</h3><div class="rate">${stars(p.rate)} <small>${fa(p.rate)}</small></div><p>${p.desc}</p><div class="row"><b>${fmt(p.price)}</b><span><button class="ghost" data-v="${p.id}">۳بعدی</button><button data-a="${p.id}">افزودن</button></span></div></article>`).join('');
+}
+function add(id){cart[id]=(cart[id]||0)+1;drawCart();toast('به سبد خرید اضافه شد')}
+function drawCart(){
+  const ids=Object.keys(cart).filter(i=>cart[i]>0);let total=0,n=0;
+  $('#cl').innerHTML=ids.length?ids.map(i=>{const p=P.find(x=>x.id==i);total+=p.price*cart[i];n+=cart[i];
+    return `<li><span>${p.name}<br><small>${fmt(p.price)}</small></span><span class="qty"><button class="ghost" data-m="${i}">−</button>${fa(cart[i])}<button class="ghost" data-p="${i}">+</button></span></li>`}).join(''):'<li>سبد خالی است. یک محصول از فهرست اضافه کنید.</li>';
+  $('#ct').textContent=fmt(total);$('#cnt').textContent=fa(n);
+  try{localStorage.setItem('kh-cart',JSON.stringify(cart))}catch(e){}
+}
+const cartOpen=o=>{$('#cart').classList.toggle('open',o);$('#ov').classList.toggle('on',o)};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+  if(d.v){show(P.find(p=>p.id==d.v));stage.scrollIntoView({block:'center'})}
+  else if(d.a)add(d.a);
+  else if(d.p){cart[d.p]++;drawCart()}
+  else if(d.m){cart[d.m]--;drawCart()}
+  else if(d.f){filter=d.f;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b===t));grid()}
+});
+$('#pa').onclick=()=>add(cur.id);
+$('#cartBtn').onclick=()=>cartOpen(true);$('#cc').onclick=()=>cartOpen(false);$('#ov').onclick=()=>cartOpen(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cartOpen(false)});
+$('#co').onclick=()=>toast('این یک نسخه نمایشی است؛ پرداخت هنوز متصل نشده.');
+swatches();P.forEach(snap);size();show(P[0]);grid();drawCart();
+</script>
+</body>
+</html>
